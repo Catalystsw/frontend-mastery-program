@@ -77,6 +77,7 @@ modules/
 repo/
   jobboard-deck.html      the exercise repo, explained end to end
 assets/                   screenshots and recordings, shared by every deck
+architecture/             how the video tags reach the public architecture repos, and the script that applies them
 ```
 
 Everything a module needs lives in its own folder, so module 7 can be built without opening
