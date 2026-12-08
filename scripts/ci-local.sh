@@ -10,6 +10,7 @@ cd "$(dirname "$0")/.."
 node --version
 echo "== shell scripts parse"
 bash -n scripts/ci-local.sh
+bash -n architecture/tag-videos.sh
 echo "== lint"
 npm run --silent lint
 echo "== tests"
