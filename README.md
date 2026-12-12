@@ -60,10 +60,12 @@ modules/
     deck.html             the language under the framework — 44 slides, one video per lesson
   04-typescript-frontend/
     deck.html             types that make the wrong state impossible — 20 slides
+    complementary-deck.html  TypeScript from zero, and the build walked through — 13 slides
   05-react-deeply/
     deck.html             the render model, components built live, boundaries and the profiler — 42 slides
   06-data-state-routing/
     deck.html             whose state is it — the server's or yours — 33 slides
+    complementary-deck.html  routing from zero, and polling vs SSE vs WebSockets — 11 slides
   07-nextjs-rendering/
     deck.html             a rendering strategy per route — 27 slides
   08-performance-testing-security/
